@@ -1,0 +1,717 @@
+[
+  {
+    "rank": 1,
+    "level": 1,
+    "questionText": "What color is the planet Mars?",
+    "options": [
+      {"id":"A","text":"Blue"},
+      {"id":"B","text":"Red"},
+      {"id":"C","text":"Green"},
+      {"id":"D","text":"Yellow"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"Mars looks red because its surface is covered with iron dust."
+  },
+  {
+    "rank": 1,
+    "level": 2,
+    "questionText": "Which planet is known as the Blue Planet?",
+    "options": [
+      {"id":"A","text":"Earth"},
+      {"id":"B","text":"Venus"},
+      {"id":"C","text":"Jupiter"},
+      {"id":"D","text":"Mercury"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"Earth appears blue because most of its surface is covered by water."
+  },
+  {
+    "rank": 1,
+    "level": 3,
+    "questionText": "What do we call the big bright ball we see in the sky during the day?",
+    "options": [
+      {"id":"A","text":"The Moon"},
+      {"id":"B","text":"The Sun"},
+      {"id":"C","text":"A Star"},
+      {"id":"D","text":"A Planet"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"The Sun is a giant star that gives light and warmth to Earth."
+  },
+  {
+    "rank": 1,
+    "level": 4,
+    "questionText": "Which planet is closest to the Sun?",
+    "options": [
+      {"id":"A","text":"Mercury"},
+      {"id":"B","text":"Venus"},
+      {"id":"C","text":"Earth"},
+      {"id":"D","text":"Mars"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"Mercury is the closest planet to the Sun and has very high daytime temperatures."
+  },
+  {
+    "rank": 1,
+    "level": 5,
+    "questionText": "How many planets are there in our Solar System?",
+    "options": [
+      {"id":"A","text":"9"},
+      {"id":"B","text":"7"},
+      {"id":"C","text":"8"},
+      {"id":"D","text":"6"}
+    ],
+    "correctOptionId":"C",
+    "explanation":"There are 8 planets in our Solar System since Pluto is now a dwarf planet."
+  },
+  {
+    "rank": 2,
+    "level": 1,
+    "questionText": "Which planet has beautiful rings around it?",
+    "options": [
+      {"id":"A","text":"Jupiter"},
+      {"id":"B","text":"Saturn"},
+      {"id":"C","text":"Uranus"},
+      {"id":"D","text":"Neptune"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"Saturn is famous for its bright and wide ring system made of ice and rocks."
+  },
+  {
+    "rank": 2,
+    "level": 2,
+    "questionText": "Which planet is called Earth’s Twin?",
+    "options": [
+      {"id":"A","text":"Mars"},
+      {"id":"B","text":"Venus"},
+      {"id":"C","text":"Mercury"},
+      {"id":"D","text":"Neptune"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"Venus is called Earth’s twin because it’s similar in size and mass."
+  },
+  {
+    "rank": 2,
+    "level": 3,
+    "questionText": "What is the name of the planet known for its big red spot?",
+    "options": [
+      {"id":"A","text":"Mars"},
+      {"id":"B","text":"Neptune"},
+      {"id":"C","text":"Jupiter"},
+      {"id":"D","text":"Venus"}
+    ],
+    "correctOptionId":"C",
+    "explanation":"Jupiter’s Great Red Spot is a giant storm that has been raging for hundreds of years."
+  },
+  {
+    "rank": 2,
+    "level": 4,
+    "questionText": "What do we call the path planets take around the Sun?",
+    "options": [
+      {"id":"A","text":"Orbit"},
+      {"id":"B","text":"Route"},
+      {"id":"C","text":"Circle"},
+      {"id":"D","text":"Loop"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"An orbit is the path a planet takes as it revolves around the Sun."
+  },
+  {
+    "rank": 2,
+    "level": 5,
+    "questionText": "Which planet is farthest from the Sun?",
+    "options": [
+      {"id":"A","text":"Neptune"},
+      {"id":"B","text":"Uranus"},
+      {"id":"C","text":"Saturn"},
+      {"id":"D","text":"Pluto"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"Neptune is the eighth and farthest planet from the Sun."
+  },
+  {
+    "rank": 3,
+    "level": 1,
+    "questionText": "Who was the first person to walk on the Moon?",
+    "options": [
+      {"id":"A","text":"Buzz Aldrin"},
+      {"id":"B","text":"Neil Armstrong"},
+      {"id":"C","text":"Yuri Gagarin"},
+      {"id":"D","text":"Kalpana Chawla"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"Neil Armstrong stepped on the Moon in 1969 and said, 'That’s one small step for man, one giant leap for mankind.'"
+  },
+  {
+    "rank": 3,
+    "level": 2,
+    "questionText": "Which is the only natural satellite of Earth?",
+    "options": [
+      {"id":"A","text":"Mars"},
+      {"id":"B","text":"Moon"},
+      {"id":"C","text":"Venus"},
+      {"id":"D","text":"Pluto"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"The Moon is Earth’s only natural satellite that revolves around us."
+  },
+  {
+    "rank": 3,
+    "level": 3,
+    "questionText": "Which Indian scientist studied the motions of planets and stars in Odisha?",
+    "options": [
+      {"id":"A","text":"Pathani Samanta"},
+      {"id":"B","text":"C.V. Raman"},
+      {"id":"C","text":"S. Chandrasekhar"},
+      {"id":"D","text":"Homi Bhabha"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"Pathani Samanta from Odisha was a great astronomer who observed the sky using handmade instruments."
+  },
+  {
+    "rank": 3,
+    "level": 4,
+    "questionText": "Which spacecraft carried India’s first mission to the Moon?",
+    "options": [
+      {"id":"A","text":"Chandrayaan-1"},
+      {"id":"B","text":"Mangalyaan"},
+      {"id":"C","text":"Aryabhata"},
+      {"id":"D","text":"Astrosat"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"ISRO’s Chandrayaan-1 launched in 2008 and discovered water on the Moon!"
+  },
+  {
+    "rank": 3,
+    "level": 5,
+    "questionText": "Who was the first Indian woman in space?",
+    "options": [
+      {"id":"A","text":"Sunita Williams"},
+      {"id":"B","text":"Kalpana Chawla"},
+      {"id":"C","text":"Tessy Thomas"},
+      {"id":"D","text":"Indira Gandhi"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"Kalpana Chawla flew on NASA’s Columbia Space Shuttle and inspired millions."
+  },
+  {
+    "rank": 4,
+    "level": 1,
+    "questionText": "What is the Milky Way?",
+    "options": [
+      {"id":"A","text":"A Candy"},
+      {"id":"B","text":"Our Galaxy"},
+      {"id":"C","text":"A Planet"},
+      {"id":"D","text":"A Star"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"The Milky Way is the galaxy that contains our Solar System."
+  },
+  {
+    "rank": 4,
+    "level": 2,
+    "questionText": "What do we call a group of stars forming a pattern in the sky?",
+    "options": [
+      {"id":"A","text":"Constellation"},
+      {"id":"B","text":"Cluster"},
+      {"id":"C","text":"Orbit"},
+      {"id":"D","text":"Meteor"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"Constellations are star patterns like Orion and Ursa Major that help us identify stars."
+  },
+  {
+    "rank": 4,
+    "level": 3,
+    "questionText": "Which planet is famous for having the strongest winds?",
+    "options": [
+      {"id":"A","text":"Uranus"},
+      {"id":"B","text":"Neptune"},
+      {"id":"C","text":"Jupiter"},
+      {"id":"D","text":"Mars"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"Neptune’s winds can reach speeds faster than sound!"
+  },
+  {
+    "rank": 4,
+    "level": 4,
+    "questionText": "Which is India’s space agency?",
+    "options": [
+      {"id":"A","text":"ISRO"},
+      {"id":"B","text":"NASA"},
+      {"id":"C","text":"ESA"},
+      {"id":"D","text":"Roscosmos"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"ISRO (Indian Space Research Organisation) builds and launches India’s satellites and missions."
+  },
+  {
+    "rank": 4,
+    "level": 5,
+    "questionText": "Which planet is known as the 'Morning Star' or 'Evening Star'?",
+    "options": [
+      {"id":"A","text":"Venus"},
+      {"id":"B","text":"Mercury"},
+      {"id":"C","text":"Jupiter"},
+      {"id":"D","text":"Saturn"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"Venus shines brightly and is visible just before sunrise or after sunset."
+  },
+  {
+    "rank": 5,
+    "level": 1,
+    "questionText": "What are shooting stars actually called?",
+    "options": [
+      {"id":"A","text":"Comets"},
+      {"id":"B","text":"Meteors"},
+      {"id":"C","text":"Asteroids"},
+      {"id":"D","text":"Planets"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"Shooting stars are meteors — small rocks burning as they enter Earth’s atmosphere."
+  },
+  {
+    "rank": 5,
+    "level": 2,
+    "questionText": "Which Indian rocket carried the Mars Orbiter Mission?",
+    "options": [
+      {"id":"A","text":"PSLV"},
+      {"id":"B","text":"GSLV"},
+      {"id":"C","text":"SLV"},
+      {"id":"D","text":"LVM3"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"ISRO used the Polar Satellite Launch Vehicle (PSLV) for India’s Mars Mission."
+  },
+  {
+    "rank": 5,
+    "level": 3,
+    "questionText": "Who was the first human to travel into space?",
+    "options": [
+      {"id":"A","text":"Neil Armstrong"},
+      {"id":"B","text":"Yuri Gagarin"},
+      {"id":"C","text":"Alan Shepard"},
+      {"id":"D","text":"Valentina Tereshkova"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"Yuri Gagarin, from Russia, became the first person in space in 1961."
+  },
+  {
+    "rank": 5,
+    "level": 4,
+    "questionText": "Which natural phenomenon occurs due to the Moon’s shadow on Earth?",
+    "options": [
+      {"id":"A","text":"Solar Eclipse"},
+      {"id":"B","text":"Lunar Eclipse"},
+      {"id":"C","text":"New Moon"},
+      {"id":"D","text":"Meteor Shower"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"A solar eclipse happens when the Moon blocks sunlight from reaching Earth."
+  },
+  {
+    "rank": 5,
+    "level": 5,
+    "questionText": "Who wrote the famous book 'Siddhanta Darpana' in Odisha?",
+    "options": [
+      {"id":"A","text":"Aryabhata"},
+      {"id":"B","text":"Pathani Samanta"},
+      {"id":"C","text":"Bhaskaracharya"},
+      {"id":"D","text":"Varahamihira"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"Pathani Samanta’s 'Siddhanta Darpana' is a brilliant work on traditional Indian astronomy."
+  },
+  {
+    "rank": 6,
+    "level": 1,
+    "questionText": "Which planet has the largest number of moons?",
+    "options": [
+      {"id":"A","text":"Saturn"},
+      {"id":"B","text":"Jupiter"},
+      {"id":"C","text":"Mars"},
+      {"id":"D","text":"Earth"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"Saturn has more than 80 moons, the highest in the Solar System."
+  },
+  {
+    "rank": 6,
+    "level": 2,
+    "questionText": "What is the speed of light in vacuum approximately?",
+    "options": [
+      {"id":"A","text":"300,000 km/s"},
+      {"id":"B","text":"150,000 km/s"},
+      {"id":"C","text":"30,000 km/s"},
+      {"id":"D","text":"3,000 km/s"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"Light travels about 300,000 kilometers per second in a vacuum."
+  },
+  {
+    "rank": 6,
+    "level": 3,
+    "questionText": "Who was the first Indian to reach space?",
+    "options": [
+      {"id":"A","text":"Rakesh Sharma"},
+      {"id":"B","text":"Kalpana Chawla"},
+      {"id":"C","text":"Sunita Williams"},
+      {"id":"D","text":"Vikram Sarabhai"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"Rakesh Sharma flew aboard Soyuz T-11 in 1984, saying 'Saare Jahan Se Achha!' from space."
+  },
+  {
+    "rank": 6,
+    "level": 4,
+    "questionText": "What instrument is used to observe distant stars and planets?",
+    "options": [
+      {"id":"A","text":"Microscope"},
+      {"id":"B","text":"Periscope"},
+      {"id":"C","text":"Telescope"},
+      {"id":"D","text":"Binoculars"}
+    ],
+    "correctOptionId":"C",
+    "explanation":"A telescope gathers light to let us see faraway stars, planets, and galaxies."
+  },
+  {
+    "rank": 6,
+    "level": 5,
+    "questionText": "Who is known as the 'Father of Indian Space Program'?",
+    "options": [
+      {"id":"A","text":"Dr. A.P.J. Abdul Kalam"},
+      {"id":"B","text":"Vikram Sarabhai"},
+      {"id":"C","text":"Homi Bhabha"},
+      {"id":"D","text":"Satish Dhawan"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"Dr. Vikram Sarabhai founded ISRO and started India’s journey into space."
+  },
+  {
+    "rank": 7,
+    "level": 1,
+    "questionText": "Which planet is known for its tilted axis, making it roll like a ball?",
+    "options": [
+      {"id":"A","text":"Venus"},
+      {"id":"B","text":"Uranus"},
+      {"id":"C","text":"Saturn"},
+      {"id":"D","text":"Jupiter"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"Uranus spins on its side because of a huge collision in its early history."
+  },
+  {
+    "rank": 7,
+    "level": 2,
+    "questionText": "What is the hottest planet in our Solar System?",
+    "options": [
+      {"id":"A","text":"Mercury"},
+      {"id":"B","text":"Venus"},
+      {"id":"C","text":"Earth"},
+      {"id":"D","text":"Mars"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"Venus is hotter than Mercury due to its thick carbon dioxide atmosphere trapping heat."
+  },
+  {
+    "rank": 7,
+    "level": 3,
+    "questionText": "Which Indian observatory is one of the oldest in Asia?",
+    "options": [
+      {"id":"A","text":"Jantar Mantar"},
+      {"id":"B","text":"IUCAA"},
+      {"id":"C","text":"PRL Ahmedabad"},
+      {"id":"D","text":"Aryabhatta Observatory"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"Jantar Mantar, built by Maharaja Jai Singh II, was used to observe stars and planets without telescopes."
+  },
+  {
+    "rank": 7,
+    "level": 4,
+    "questionText": "Which element makes the Sun shine brightly?",
+    "options": [
+      {"id":"A","text":"Oxygen"},
+      {"id":"B","text":"Hydrogen"},
+      {"id":"C","text":"Carbon"},
+      {"id":"D","text":"Iron"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"The Sun fuses hydrogen atoms to create helium, releasing energy as light and heat."
+  },
+  {
+    "rank": 7,
+    "level": 5,
+    "questionText": "What is the name of the first artificial satellite launched by India?",
+    "options": [
+      {"id":"A","text":"Bhaskara"},
+      {"id":"B","text":"Aryabhata"},
+      {"id":"C","text":"Rohini"},
+      {"id":"D","text":"INSAT"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"Aryabhata, launched in 1975, was India’s first satellite, named after the ancient Indian mathematician."
+  },
+  {
+    "rank": 8,
+    "level": 1,
+    "questionText": "Which famous Odia scientist measured time using shadow and sticks?",
+    "options": [
+      {"id":"A","text":"Pathani Samanta"},
+      {"id":"B","text":"Dr. Kalam"},
+      {"id":"C","text":"Jagadish Chandra Bose"},
+      {"id":"D","text":"Aryabhata"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"Pathani Samanta built his own instruments using bamboo and wood to study celestial motion."
+  },
+  {
+    "rank": 8,
+    "level": 2,
+    "questionText": "What is a black hole?",
+    "options": [
+      {"id":"A","text":"A hole in space"},
+      {"id":"B","text":"A planet"},
+      {"id":"C","text":"A region with gravity so strong that not even light can escape"},
+      {"id":"D","text":"A star that shines black"}
+    ],
+    "correctOptionId":"C",
+    "explanation":"A black hole forms when massive stars collapse under their gravity."
+  },
+  {
+    "rank": 8,
+    "level": 3,
+    "questionText": "Which Indian-born scientist won the Nobel Prize for his work on black holes?",
+    "options": [
+      {"id":"A","text":"C.V. Raman"},
+      {"id":"B","text":"S. Chandrasekhar"},
+      {"id":"C","text":"Homi Bhabha"},
+      {"id":"D","text":"Abdul Kalam"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"Subrahmanyan Chandrasekhar won the Nobel Prize for discovering the Chandrasekhar Limit in stellar evolution."
+  },
+  {
+    "rank": 8,
+    "level": 4,
+    "questionText": "What is the Indian regional satellite navigation system called?",
+    "options": [
+      {"id":"A","text":"IRNSS"},
+      {"id":"B","text":"INSAT"},
+      {"id":"C","text":"GAGAN"},
+      {"id":"D","text":"NAVIC"}
+    ],
+    "correctOptionId":"D",
+    "explanation":"NAVIC (Navigation with Indian Constellation) is India’s own GPS system."
+  },
+  {
+    "rank": 8,
+    "level": 5,
+    "questionText": "Which planet has a day longer than its year?",
+    "options": [
+      {"id":"A","text":"Venus"},
+      {"id":"B","text":"Mars"},
+      {"id":"C","text":"Mercury"},
+      {"id":"D","text":"Neptune"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"Venus rotates so slowly that one day on Venus lasts longer than one Venus year!"
+  },
+  {
+    "rank": 9,
+    "level": 1,
+    "questionText": "Who is known as the Missile Man of India?",
+    "options": [
+      {"id":"A","text":"Dr. Vikram Sarabhai"},
+      {"id":"B","text":"Dr. A.P.J. Abdul Kalam"},
+      {"id":"C","text":"Dr. Satish Dhawan"},
+      {"id":"D","text":"Dr. Pathani Samanta"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"Dr. A.P.J. Abdul Kalam developed India’s missile and space technology programs."
+  },
+  {
+    "rank": 9,
+    "level": 2,
+    "questionText": "Which ISRO mission reached Mars on its first attempt?",
+    "options": [
+      {"id":"A","text":"Chandrayaan-2"},
+      {"id":"B","text":"Mangalyaan"},
+      {"id":"C","text":"Astrosat"},
+      {"id":"D","text":"Aditya-L1"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"Mangalyaan, India’s Mars Orbiter Mission, succeeded on its first try in 2014 — a world record!"
+  },
+  {
+    "rank": 9,
+    "level": 3,
+    "questionText": "What is the Chandrasekhar Limit related to?",
+    "options": [
+      {"id":"A","text":"Planet Orbits"},
+      {"id":"B","text":"Black Holes"},
+      {"id":"C","text":"White Dwarfs"},
+      {"id":"D","text":"Meteor Showers"}
+    ],
+    "correctOptionId":"C",
+    "explanation":"It defines the maximum mass a white dwarf can have before collapsing into a neutron star or black hole."
+  },
+  {
+    "rank": 9,
+    "level": 4,
+    "questionText": "Which ISRO center is located in Odisha?",
+    "options": [
+      {"id":"A","text":"ISAC"},
+      {"id":"B","text":"SHAR"},
+      {"id":"C","text":"IIRS"},
+      {"id":"D","text":"None; but Odisha has scientists who contributed greatly like Pathani Samanta"}
+    ],
+    "correctOptionId":"D",
+    "explanation":"Odisha doesn't host an ISRO center but has produced great minds like Pathani Samanta who inspired modern astronomy."
+  },
+  {
+    "rank": 9,
+    "level": 5,
+    "questionText": "What causes seasons on Earth?",
+    "options": [
+      {"id":"A","text":"Distance from Sun"},
+      {"id":"B","text":"Tilt of Earth’s Axis"},
+      {"id":"C","text":"Moon’s Orbit"},
+      {"id":"D","text":"Sunspots"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"The tilt of Earth’s axis causes sunlight to hit differently, creating seasons."
+  },
+  {
+    "rank": 10,
+    "level": 1,
+    "questionText": "Which Odia scholar is called the ‘Human Computer’ of ancient India?",
+    "options": [
+      {"id":"A","text":"Pathani Samanta"},
+      {"id":"B","text":"Aryabhata"},
+      {"id":"C","text":"Bhaskara II"},
+      {"id":"D","text":"Varahamihira"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"Pathani Samanta calculated planetary positions with incredible accuracy using traditional instruments."
+  },
+  {
+    "rank": 10,
+    "level": 2,
+    "questionText": "Which mission successfully landed near the Moon’s South Pole?",
+    "options": [
+      {"id":"A","text":"Chandrayaan-1"},
+      {"id":"B","text":"Chandrayaan-3"},
+      {"id":"C","text":"Mangalyaan"},
+      {"id":"D","text":"Astrosat"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"ISRO’s Chandrayaan-3 made India the first country to land near the Moon’s south pole in 2023."
+  },
+  {
+    "rank": 10,
+    "level": 3,
+    "questionText": "Which Indian telescope studies stars and galaxies from space?",
+    "options": [
+      {"id":"A","text":"Astrosat"},
+      {"id":"B","text":"Hubble"},
+      {"id":"C","text":"Aryabhata"},
+      {"id":"D","text":"Spitzer"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"Astrosat is India’s first space observatory launched in 2015 to study distant stars and galaxies."
+  },
+  {
+    "rank": 10,
+    "level": 4,
+    "questionText": "Which Odia festival celebrates the movements of the Sun?",
+    "options": [
+      {"id":"A","text":"Ratha Yatra"},
+      {"id":"B","text":"Makar Sankranti"},
+      {"id":"C","text":"Dola Yatra"},
+      {"id":"D","text":"Kumar Purnima"}
+    ],
+    "correctOptionId":"B",
+    "explanation":"Makar Sankranti marks the Sun’s movement into Capricorn — celebrated widely in Odisha."
+  },
+  {
+    "rank": 10,
+    "level": 5,
+    "questionText": "What is a galaxy cluster?",
+    "options": [
+      {"id":"A","text":"A group of galaxies held together by gravity"},
+      {"id":"B","text":"A single bright galaxy"},
+      {"id":"C","text":"A group of comets"},
+      {"id":"D","text":"A planetary ring"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"A galaxy cluster is a large group of galaxies bound together by gravity."
+  },
+  {
+    "rank": 11,
+    "level": 1,
+    "questionText": "What is the Big Bang Theory about?",
+    "options": [
+      {"id":"A","text":"The birth of the Universe"},
+      {"id":"B","text":"A huge star explosion"},
+      {"id":"C","text":"Formation of black holes"},
+      {"id":"D","text":"Solar system creation"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"The Big Bang Theory explains how the universe began about 13.8 billion years ago."
+  },
+  {
+    "rank": 11,
+    "level": 2,
+    "questionText": "Which Indian observatory studies gravitational waves?",
+    "options": [
+      {"id":"A","text":"LIGO-India"},
+      {"id":"B","text":"Jantar Mantar"},
+      {"id":"C","text":"IUCAA"},
+      {"id":"D","text":"Aryabhatta Station"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"LIGO-India will help detect ripples in space-time called gravitational waves."
+  },
+  {
+    "rank": 11,
+    "level": 3,
+    "questionText": "Which spacecraft carried humans to the Moon for the first time?",
+    "options": [
+      {"id":"A","text":"Apollo 11"},
+      {"id":"B","text":"Challenger"},
+      {"id":"C","text":"Voyager 1"},
+      {"id":"D","text":"Columbia"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"Apollo 11 took humans to the Moon in 1969 with Neil Armstrong and Buzz Aldrin."
+  },
+  {
+    "rank": 11,
+    "level": 4,
+    "questionText": "Which planet has the largest volcano in the Solar System?",
+    "options": [
+      {"id":"A","text":"Earth"},
+      {"id":"B","text":"Venus"},
+      {"id":"C","text":"Mars"},
+      {"id":"D","text":"Jupiter"}
+    ],
+    "correctOptionId":"C",
+    "explanation":"Mars has Olympus Mons, the largest volcano in the Solar System."
+  },
+  {
+    "rank": 11,
+    "level": 5,
+    "questionText": "What did Pathani Samanta teach us about science?",
+    "options": [
+      {"id":"A","text":"That science can be explored with curiosity and simple tools"},
+      {"id":"B","text":"That only machines can study stars"},
+      {"id":"C","text":"That space is only for adults"},
+      {"id":"D","text":"That astronomy is impossible without technology"}
+    ],
+    "correctOptionId":"A",
+    "explanation":"Pathani Samanta showed that curiosity and simple instruments can uncover the wonders of the universe."
+  }
+]
