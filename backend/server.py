@@ -163,6 +163,15 @@ async def seed_questions_from_json(conn):
 # Create the main app
 app = FastAPI(lifespan=lifespan)
 
+# Add CORS middleware BEFORE adding routes
+app.add_middleware(
+    CORSMiddleware,
+    allow_credentials=True,
+    allow_origins=os.environ.get('CORS_ORIGINS', '*').split(','),
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
 # Create a router with the /api prefix
 api_router = APIRouter(prefix="/api")
 
